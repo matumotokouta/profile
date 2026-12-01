@@ -88,7 +88,7 @@ function showGesture(categoryName, confidence) {
 
   result.textContent = gesture.name;
   score.textContent = `信頼度 ${Math.round(confidence * 100)}%`;
-  warning.hidden = confidence >= 0.8;
+  warning.hidden = confidence >= 0.65;
   document.body.style.backgroundColor = gesture.background;
   document.body.style.setProperty("--result-color", gesture.text);
   gestureImage.src = makeGestureImage(gesture.icon);
