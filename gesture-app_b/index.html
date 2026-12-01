@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f0f4f8">
+    <title>AIジェスチャー認識</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main class="app">
+        <header class="app-header">
+            <p class="eyebrow">HAND GESTURE AI</p>
+            <h1>AIジェスチャー認識</h1>
+            <p class="instructions">カメラに手を映してください</p>
+        </header>
+
+        <section class="camera-panel" aria-label="カメラ映像">
+            <video id="camera" autoplay playsinline muted aria-label="カメラ映像"></video>
+        </section>
+
+        <section class="result-card" aria-label="認識結果">
+            <img id="gesture-image" alt="ジェスチャーはまだ認識されていません">
+            <div class="result-copy">
+                <p class="result-label">認識したジェスチャー</p>
+                <h2 id="result">未認識</h2>
+                <p id="score" class="score"></p>
+            </div>
+        </section>
+
+        <p id="warning" class="warning" role="status" hidden>
+            認識の信頼度が低いため、手の形を確認してください。
+        </p>
+        <p id="status" class="status" role="status">カメラ停止中</p>
+
+        <div class="controls">
+            <button id="start" class="start-button" type="button">カメラを起動</button>
+            <button id="stop" class="stop-button" type="button">カメラを停止</button>
+        </div>
+    </main>
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
