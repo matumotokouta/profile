@@ -86,7 +86,7 @@ async function startCamera() {
 
 // AIによるジェスチャー認識
 function detectGesture() {
-
+    score.classList.remove("low", "medium", "high");
     if (!running) return;
 
     if (
@@ -107,7 +107,6 @@ function detectGesture() {
         if (hand) {
 
             const gesture = hand.categoryName;
-            score.classList.remove("low", "medium", "high");
 
             // 認識結果を表示
             //result.textContent = gesture;
