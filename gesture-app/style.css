@@ -21,17 +21,18 @@ video {
 
 #score {
     font-size: 24px;
+    font-color: black;
     margin-top: 10px;
     margin-bottom: 20px;
 }
 #score.low {
-    color: red;
+    background-color: red;
 }
 #score.medium {
-    color: yellow;
+    background-color: yellow;
 }
 #score.high {
-    color: green;
+    background-color: green;
 }
 
 button {
