@@ -1,0 +1,42 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: #f0f4f8;
+    padding: 20px;
+}
+
+video {
+    width: 100%;
+    max-width: 480px;
+    background-color: #222;
+    border-radius: 12px;
+    transform: scaleX(-1);
+}
+
+#result {
+    font-size: 36px;
+    color: #1565c0;
+    margin-bottom: 20px;
+}
+
+#score {
+    font-size: 24px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+#score.low {
+    color: red;
+}
+#score.medium {
+    color: yellow;
+}
+#score.high {
+    color: green;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
