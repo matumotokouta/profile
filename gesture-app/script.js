@@ -120,11 +120,11 @@ function detectGesture() {
             score.textContent = Math.round(hand.score * 100) + "%";
 
             // スコアに応じて色を変更
-            if (hand.score < 0.35) {
+            if (hand.score < 0.65) {
                 score.classList.add("low");
                 score.classList.remove("medium");
                 score.classList.remove("high");
-            } else if (hand.score < 0.6) {
+            } else if (hand.score < 0.80) {
                 score.classList.add("medium");
                 score.classList.remove("low");
                 score.classList.remove("high");
