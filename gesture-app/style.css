@@ -20,19 +20,19 @@ video {
 }
 
 #score {
+    size: 48px;
     font-size: 24px;
-    font-color: black;
-    margin-top: 10px;
+    color: black;
     margin-bottom: 20px;
 }
 #score.low {
-    background-color: red;
+    background-color: mistyrose;
 }
 #score.medium {
-    background-color: yellow;
+    background-color: lightyellow;
 }
 #score.high {
-    background-color: green;
+    background-color: palegreen;
 }
 
 button {
