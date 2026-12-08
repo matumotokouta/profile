@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ball Drop</title>
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: sans-serif;
+            text-align: center;
+        }
+
+        canvas {
+            max-width: 100%;
+            height: auto;
+        }
+
+        button {
+            padding: 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        #message {
+            min-height: 1.5em;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ball Drop Challenge</h1>
+    <p id="status">物理演算を試そう！</p>
+    <label for="position">落とす位置
+        <input id="position" type="range" min="25" max="575" value="300">
+    </label>
+    <button id="drop">ボールを落とす</button>
+    <button id="reset">リセット</button>
+    <p id="message"></p>
+    <div id="stage"></div>
+    <script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
