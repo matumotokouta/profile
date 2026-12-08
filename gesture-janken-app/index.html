@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7ff">
+    <title>AIとじゃんけん | Gesture Janken</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main class="game">
+        <header class="page-header">
+            <p class="eyebrow">GESTURE JANKEN</p>
+            <h1>AIとじゃんけん</h1>
+            <p class="intro">カメラで認識するか、手を選んでAIと勝負しよう！</p>
+        </header>
+
+        <section class="play-layout" aria-label="プレイ画面">
+            <section class="camera-panel" aria-labelledby="camera-heading">
+                <div class="panel-heading">
+                    <div>
+                        <h2 id="camera-heading">ジェスチャー認識</h2>
+                    </div>
+                    <span id="status" class="status" role="status" aria-live="polite">
+                        <span class="status-dot"></span>カメラ停止中
+                    </span>
+                </div>
+
+                <div class="video-frame">
+                    <video id="camera" autoplay playsinline muted hidden aria-label="ジェスチャー認識用カメラ映像"></video>
+                    <div id="camera-placeholder" class="camera-placeholder">
+                        <span aria-hidden="true">📷</span>
+                        <p>カメラを起動してください</p>
+                    </div>
+                    <div id="manual-choice-view" class="manual-choice-view" aria-live="polite" hidden>
+                        <span id="manual-choice-emoji" class="large-emoji" aria-hidden="true"></span>
+                        <p id="manual-choice-name"></p>
+                    </div>
+                </div>
+
+                <div class="gesture-output" aria-live="polite" aria-atomic="true">
+                    <span id="recognized-hand" class="recognized-emoji" aria-hidden="true" hidden></span>
+                    <p id="recognized-name">手の形をカメラに見せてね</p>
+                    <p id="score" class="confidence"></p>
+                </div>
+            </section>
+
+            <section class="ai-panel" aria-label="AIが出す手">
+                <p class="eyebrow">AI</p>
+                <div id="ai-hand" class="ai-emoji" aria-label="AIの手">🤖</div>
+                <p id="ai-name" class="ai-name">準備中</p>
+            </section>
+        </section>
+
+        <section class="round-result" aria-live="polite" aria-atomic="true">
+            <p class="eyebrow">AI と あなた</p>
+            <p id="result">じゃんけんを始めよう！</p>
+        </section>
+
+        <section class="manual-section" aria-labelledby="manual-heading">
+            <div class="manual-heading">
+                <h2 id="manual-heading">手を選んで勝負</h2>
+            </div>
+            <div id="hand-buttons" class="hand-buttons" aria-label="手を選ぶ">
+                <button class="hand-button" type="button" data-gesture="rock">
+                    <span aria-hidden="true">✊</span><span>グー</span>
+                </button>
+                <button class="hand-button" type="button" data-gesture="scissors">
+                    <span aria-hidden="true">✌️</span><span>チョキ</span>
+                </button>
+                <button class="hand-button" type="button" data-gesture="paper">
+                    <span aria-hidden="true">✋</span><span>パー</span>
+                </button>
+            </div>
+        </section>
+
+        <div class="camera-controls">
+            <button id="start" class="button button-primary" type="button">カメラを起動</button>
+            <button id="stop" class="button button-secondary" type="button">カメラを停止</button>
+        </div>
+
+        <p class="privacy-note">カメラ映像はこのページ内での認識にのみ使用され、保存されません。</p>
+    </main>
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
